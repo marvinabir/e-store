@@ -13,9 +13,9 @@ POST http://localhost:3000/users/register
 Content-Type: application/json
 
 {
-    "email": "marvo@gmail.com",
+    "email": "marvho@gmail.com",
     "password": "marvo@MIX",
-    "name": "Admin2",
+    "name": "Admin23",
     "role": "ADMIN"
 }
 
@@ -25,8 +25,8 @@ Content-Type: application/json
 
 {
    
-    "email": "testuser1@example.com",
-    "password": "Password123"
+    "email": "marvho@gmail.com",
+    "password": "marvo@MIX"
 }
 
 ### Login as admin
