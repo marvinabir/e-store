@@ -12,20 +12,23 @@ import adminUserRoutes from "./routes/admin-user.routes";
 dotenv.config();
 
 const app = express();
-const PORT = process.env.PORT || 3000;
-
+const PORT = Number(process.env.PORT) || 3000;
 /**
  * Configure CORS
  */
+const allowedOrigins: string[] = [
+  "http://localhost:4200",
+  process.env.FRONTEND_URL
+].filter((origin): origin is string => Boolean(origin));
+
 const corsOptions = {
-  origin: "http://localhost:4200",
+  origin: allowedOrigins,
   methods: ["GET", "POST", "PUT", "DELETE"],
   allowedHeaders: ["Content-Type", "Authorization"],
+  credentials: true
 };
 
-
 app.use(cors(corsOptions));
-
 
 
 /**
@@ -52,6 +55,6 @@ app.get("/", (req, res) => {
 /**
  * Start the server
  */
-app.listen(PORT, () => {
-  console.log(`Server is running on http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Server is running on port ${PORT}`);
 });
