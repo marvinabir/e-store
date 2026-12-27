@@ -6,7 +6,7 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class AdminCategoryService {
-  private apiUrl = 'http://localhost:3000/categories';
+  private apiUrl = 'https://shoppie-backend.onrender.com/categories';
 
   constructor(private http: HttpClient) {}
 

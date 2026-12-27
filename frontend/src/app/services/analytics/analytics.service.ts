@@ -6,7 +6,7 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class AnalyticsService {
-  private apiUrl = 'http://localhost:3000';
+  private apiUrl = 'https://shoppie-backend.onrender.com';
 
   constructor(private http: HttpClient) {}
 

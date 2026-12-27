@@ -6,8 +6,8 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class ProfileService {
-  private apiUrl = 'http://localhost:3000/profile';
-  private userApiUrl = 'http://localhost:3000/users'; // Add this line
+  private apiUrl = 'https://shoppie-backend.onrender.com/profile';
+  private userApiUrl = 'https://shoppie-backend.onrender.com/users'; // Add this line
 
   constructor(private http: HttpClient) {}
 

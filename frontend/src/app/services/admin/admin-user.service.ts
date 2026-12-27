@@ -6,7 +6,7 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class AdminUserService {
-  private apiUrl = 'http://localhost:3000/admin/users';
+  private apiUrl = 'https://shoppie-backend.onrender.com/admin/users';
 
   constructor(private http: HttpClient) {}
 
